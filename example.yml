@@ -1,0 +1,8 @@
+type: custom-api
+title: 数字
+url: ${SUMMARY_URL}
+cache: 15m
+options:
+  metricPath: metrics
+template: |
+  $include: ../components/public/metric.txt

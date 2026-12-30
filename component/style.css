@@ -1,0 +1,8 @@
+lifelog-visual[data-type=metric] { container: metrics / inline-size; }
+.ll-metrics { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(9rem,100%),1fr)); gap:1.6rem 0; }
+.ll-metric { display:flex; flex-direction:column-reverse; align-items:start; justify-content:center; gap:.6rem; min-width:0; overflow-wrap:anywhere; }
+.ll-number { display:flex; align-items:baseline; flex-wrap:wrap; column-gap:.6rem; font-variant-numeric:tabular-nums; font-weight:500; line-height:1.2; }
+a.ll-metric:is(:hover,:focus-visible) .ll-number { color:var(--color-primary); }
+@container metrics (min-width:32rem) {
+  .ll-metric + .ll-metric { padding-inline-start:clamp(1.2rem,4cqi,2.4rem); border-inline-start:1px solid var(--color-separator); }
+}
